@@ -21,8 +21,14 @@
         ],
         "cover": "packages/zebflow.produktiva/media/cover.webp",
         "readme": "packages/zebflow.produktiva/README.md",
-        "latest_version": "0.1.0",
+        "latest_version": "0.1.1",
         "releases": [
+          {
+            "version": "0.1.1",
+            "path": "packages/zebflow.produktiva/0.1.1/package.json",
+            "sha256": "648e161b4a229eb6bd9fd3c78c97537b761a06f215f3bc84d4ef307aee73fbfc",
+            "size_bytes": 163547
+          },
           {
             "version": "0.1.0",
             "path": "packages/zebflow.produktiva/0.1.0/package.json",

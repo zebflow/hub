@@ -37,9 +37,12 @@ out in the room's tick pipeline.
 
 ## After installing
 
-1. **Switch on WebSocket rooms**: Settings → Addressing → WebSocket rooms.
-   A new project has them off, and the island needs them.
-2. Open `/produktiva`.
+Open `/produktiva`.
+
+The island needs WebSocket rooms, which a new project has off. A Zebflow
+that switches on what a package needs lists **Surfaces switched on: ws** in
+the install review and does it for you. If your install review does not
+list it, switch them on yourself: Settings → Addressing → WebSocket rooms.
 
 ## Make it yours
 
@@ -55,8 +58,12 @@ out in the room's tick pipeline.
 
 ## Known limits
 
-- When the last traveller leaves, the room clears its state before the
-  leave step can save it. Progress is also saved every ten seconds and at once
-  on every level, point spent and fall, so at most a few seconds of walking
-  are lost.
 - There is no sign-in yet: progress belongs to the browser it was made in.
+- Progress is saved when you leave, every ten seconds, and at once on every
+  level, point spent and fall. On a Zebflow whose rooms clear their state
+  before the last traveller's leave step runs, that last save is skipped,
+  and at most a few seconds of walking are lost.
+
+## Licence
+
+MIT: see `LICENSE.md`. Use it, change it, and build on it.
