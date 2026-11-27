@@ -1,0 +1,36 @@
+{
+  "apiVersion": "zebflow.com/v1",
+  "kind": "HubRepositoryIndex",
+  "metadata": {
+    "name": "zebflow-hub"
+  },
+  "spec": {
+    "packages": [
+      {
+        "package_id": "zebflow.produktiva",
+        "asset_kind": "project_bundle",
+        "title": "Produktiva",
+        "description": "An online 3D island: enemies, experience, levels, points and saved progress, all in one Zebflow project.",
+        "tags": [
+          "game",
+          "3d",
+          "threejs",
+          "realtime",
+          "multiplayer",
+          "example"
+        ],
+        "cover": "packages/zebflow.produktiva/media/cover.webp",
+        "readme": "packages/zebflow.produktiva/README.md",
+        "latest_version": "0.1.0",
+        "releases": [
+          {
+            "version": "0.1.0",
+            "path": "packages/zebflow.produktiva/0.1.0/package.json",
+            "sha256": "beb841d66c0545223c063a302bfb46113b6359e58bce72f2d90f8b40fc260666",
+            "size_bytes": 161997
+          }
+        ]
+      }
+    ]
+  }
+}
